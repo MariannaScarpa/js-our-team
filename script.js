@@ -107,3 +107,10 @@ console.log(temaAttivo);
 localStorage.setItem("colore", "rosso");
 localStorage.setItem("nome-utente", "Marianna");
 localStorage.clear();
+
+const prodotto = {
+  nome: "penna",
+  prezzo: 2
+}
+const prodottoStringa = JSON.stringify(prodotto);
+console.log(prodottoStringa);
