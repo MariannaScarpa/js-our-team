@@ -62,13 +62,13 @@ function creazioneCard(member) {
   </div>`
 }
 
-const form = document.getElementById
+const form = document.getElementById("informazioni");
 const nameField = document.getElementById("name");
 const roleField = document.getElementById("role");
 const imageField = document.getElementById("img");
 const emailField = document.getElementById("email");
 
-form = addEventListener("submit", function (evento) {
+form.addEventListener("submit", function (evento) {
   evento.preventDefault();
 
   const name = nameField.value;
@@ -92,4 +92,5 @@ form = addEventListener("submit", function (evento) {
   renderTeam(teamMembers);
 })
 
-
+localStorage.setItem("volume", "80");
+localStorage.setItem("notifiche", "attive");
