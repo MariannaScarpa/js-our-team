@@ -36,3 +36,60 @@ const teamMembers = [
     img: "img/female3.png"
   }
 ];
+
+renderTeam(teamMembers);
+
+function renderTeam(listaMembri) {
+  const contenitore = document.querySelector(".container");
+
+  let card = "";
+  for (const member of listaMembri) {
+    card += creazioneCard(member)
+  }
+  contenitore.innerHTML = card;
+}
+
+function creazioneCard(member) {
+  return `<div class="card">
+    <div class="card-image">
+      <img src="./ourteam/assets/${member.img}" alt="${member.name}">
+    </div>
+    <div class="card-text">
+      <h3>${member.name}</h3>
+      <p>${member.role}</p>
+      <p><a href="${member.email}">${member.email}</a></p>
+    </div>
+  </div>`
+}
+
+const form = document.getElementById
+const nameField = document.getElementById("name");
+const roleField = document.getElementById("role");
+const imageField = document.getElementById("img");
+const emailField = document.getElementById("email");
+
+form = addEventListener("submit", function (evento) {
+  evento.preventDefault();
+
+  const name = nameField.value;
+  const role = roleField.value;
+  const img = imageField.value;
+  const email = emailField.value;
+  if (!name || !role || !img || !email) {
+    alert("Ci sono campi mancanti");
+    return;
+  }
+
+  const newMember = {
+    name,
+    role,
+    img,
+    email,
+  }
+
+
+  teamMembers.push(newMember);
+  renderTeam(teamMembers);
+})
+
+
