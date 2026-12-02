@@ -92,6 +92,7 @@ form.addEventListener("submit", function (evento) {
   renderTeam(teamMembers);
 })
 
+
 localStorage.setItem("volume", "80");
 localStorage.setItem("notifiche", "attive");
 localStorage.setItem("lingua", "IT");
@@ -101,3 +102,8 @@ localStorage.removeItem("volume");
 localStorage.setItem("tema", "chiaro");
 const temaAttivo = (localStorage.getItem("tema"));
 console.log(temaAttivo);
+
+
+localStorage.setItem("colore", "rosso");
+localStorage.setItem("nome-utente", "Marianna");
+localStorage.clear();
