@@ -94,3 +94,7 @@ form.addEventListener("submit", function (evento) {
 
 localStorage.setItem("volume", "80");
 localStorage.setItem("notifiche", "attive");
+
+localStorage.setItem("tema", "chiaro");
+const temaAttivo = (localStorage.getItem("tema"));
+console.log(temaAttivo);
