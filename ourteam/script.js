@@ -52,7 +52,7 @@ function renderTeam(listaMembri) {
 function creazioneCard(member) {
   return `<div class="card">
     <div class="card-image">
-      <img src="./ourteam/assets/${member.img}" alt="${member.name}">
+      <img src="./assets/${member.img}" alt="${member.name}">
     </div>
     <div class="card-text">
       <h3>${member.name}</h3>
@@ -92,27 +92,3 @@ form.addEventListener("submit", function (evento) {
   renderTeam(teamMembers);
 })
 
-
-localStorage.setItem("volume", "80");
-localStorage.setItem("notifiche", "attive");
-localStorage.setItem("lingua", "IT");
-
-localStorage.removeItem("volume");
-
-localStorage.setItem("tema", "chiaro");
-const temaAttivo = (localStorage.getItem("tema"));
-console.log(temaAttivo);
-
-localStorage.setItem("colore", "rosso");
-localStorage.setItem("nome-utente", "Marianna");
-localStorage.clear();
-
-const prodotto = {
-  nome: "penna",
-  prezzo: 2
-}
-const prodottoStringa = JSON.stringify(prodotto);
-console.log(prodottoStringa);
-
-const prodottoArray = JSON.parse(prodottoStringa);
-console.log(prodottoArray.prezzo);
